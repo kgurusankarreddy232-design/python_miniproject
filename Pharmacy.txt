@@ -1,0 +1,13 @@
+ID,Name,Category,Price,Stock,Expiry,Prescription
+M001,Paracetamol 500mg,Fever,20.00,120,2027-08,No
+M002,Amoxicillin 250mg,Antibiotic,85.50,40,2027-03,Yes
+M003,Cetirizine 10mg,Allergy,30.00,75,2027-11,No
+M004,Azithromycin 500mg,Antibiotic,120.00,25,2026-12,Yes
+M005,Ibuprofen 400mg,Pain Relief,35.00,90,2027-06,No
+M006,Pantoprazole 40mg,Acidity,60.00,55,2027-09,Yes
+M007,Metformin 500mg,Diabetes,45.00,60,2027-05,Yes
+M008,ORS Sachet,Hydration,15.00,200,2028-01,No
+M009,Vitamin C 500mg,Supplement,50.00,80,2027-10,No
+M010,Cough Syrup 100ml,Cough,70.00,35,2027-02,No
+M011,Dolo 650,Fever,32.00,150,2027-07,No
+M012,Ranitidine 150mg,Acidity,28.00,0,2026-10,No
